@@ -17,9 +17,5 @@ cask "corewidgets" do
 
   app "CoreWidgets.app"
 
-  zap trash: [
-    "~/Library/Application Support/CoreWidgets",
-    "~/Library/Caches/gr.ckesidis.core",
-    "~/Library/Preferences/gr.ckesidis.core.plist",
-  ]
+  zap trash: "~/Library/Containers/gr.ckesidis.core"
 end
