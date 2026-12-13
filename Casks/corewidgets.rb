@@ -17,5 +17,9 @@ cask "corewidgets" do
 
   app "CoreWidgets.app"
 
-  zap trash: "~/Library/Containers/gr.ckesidis.core"
+  zap trash: [
+    "~/Library/Containers/gr.ckesidis.core",
+    "~/Library/Containers/gr.ckesidis.core.live-music",
+    "~/Library/Containers/gr.ckesidis.core.widgets",
+  ]
 end
