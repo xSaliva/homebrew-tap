@@ -1,6 +1,6 @@
 cask "corewidgets" do
-  version "3.0.2"
-  sha256 "52ea74bf5ba0582ddcb974c32846b57803dde31d8e053fe366183932499dc982"
+  version "3.0.3"
+  sha256 "9c6c46be215f1f11ceac47c636bd2c7622cff526cf7d0971db6fb1b148df2b05"
 
   url "https://ckesid.gr/assets/palmos/corewidgets/CoreWidgets-#{version}.dmg"
   name "CoreWidgets"
